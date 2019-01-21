@@ -1,10 +1,20 @@
 **# Le Livre De Jeu**
 
-Project settings:
+Project info:
 * Project is made with laravel 5.7 
-* laravelcollective/html (see packagist) has been added.
+* PHP7.1.9
+
+Dependancies
+* laravelcollective/html
+* tinyMCE
+* chumper/zipper
+* intervention/image
 
 ## Summary
+1-Welcome Page
+2-"Parties" Game sessions interfaces
+
+
 
 
 
