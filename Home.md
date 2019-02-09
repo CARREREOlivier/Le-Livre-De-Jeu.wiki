@@ -15,10 +15,10 @@
 ***
 
 ## Summary
-1-Introduction
-2-Purpose of this site
-3-How to use it?
-4-Site's sections
+1-Introduction  
+2-Purpose of this site  
+3-How to use it?  
+4-Site's sections  
 * 4.1 Welcome
 * 4.2 Registration & Authentification 
 * 4.3 Game Sessions ("Parties")
