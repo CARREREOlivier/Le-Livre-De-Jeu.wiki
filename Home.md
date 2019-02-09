@@ -4,7 +4,7 @@ Project info:
 * Project is made with laravel 5.7 
 * PHP7.1.9
 
-Dependancies
+Dependencies
 * laravelcollective/html
 * tinyMCE
 * chumper/zipper
@@ -13,6 +13,7 @@ Dependancies
 ## Summary
 1-Welcome Page
 2-"Parties" Game sessions interfaces
+
 
 
 
